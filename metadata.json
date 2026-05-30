@@ -1,0 +1,6 @@
+{
+  "name": "智茗云岭扫码核验",
+  "description": "智茗云岭AI温控锁香·纹路溯源保真防伪扫码核验结果展示，专为创业项目路演研发演示设计。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
